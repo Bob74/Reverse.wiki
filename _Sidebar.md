@@ -1,3 +1,3 @@
-* [Home](https://github.com/Bob74/Reverse/wiki)
+* [Home](home)
 * [Dot Net Framework](Dot-Net-Framework)
 * [Java](java_home)
