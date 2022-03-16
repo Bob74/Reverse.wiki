@@ -20,7 +20,7 @@ On modifie le contenu du paquet en remplaçant des octets dans les données au f
 
 ## Exemple : Wow (Février 2010 - Event St-Valentin)
 1. (choix du personnage)
-1. CLIENT : Clic sur le bouton de connexion du personnage
+1. CLIENT : clic sur le bouton de connexion du personnage
 1. SERVEUR : envoie la carte sur laquelle se trouve le personnage, sa position, son stuff, etc
 1. CLIENT : charge la carte correspondante, place le joueur, l'équipe, etc
 
