@@ -3,7 +3,7 @@ Lors d'un échange entre un processus sur un ordinateur et un processus sur un s
 
 ## Paquets TCP
 La partie qui nous intéresse est la partie **Data** tout en bas car ce sont les données écrites par le processus émetteur que le processus destinataire va devoir lire et interpréter.  
-Il peut y avoir n'importe quelle donnée dans cette section suivant ce que le développeur a juger nécessaire d'échanger entre le client et le serveur.
+Il peut y avoir n'importe quelle donnée dans cette section suivant ce que le développeur a juger nécessaire d'échanger entre le client et le serveur.  
 ![image](https://user-images.githubusercontent.com/9498543/158708118-c929e40a-7fd6-49bc-9b7c-c38a55392262.png)
 
 ## Modification des paquets processus à la volée
