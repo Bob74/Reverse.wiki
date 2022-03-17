@@ -14,6 +14,8 @@
 But : modifier l'id de map envoyé par le serveur vers notre client pour en charger une autre à la place.  
 Pour ça on recherche l'id de la map sur laquelle on devrait apparaître et on le remplace par un autre.  
 
+Le plus dur est de trouver l'emplacement de l'id de map dans les données du paquet. Pour le retrouver, je me suis connecté plusieurs fois avec mes personnages depuis plusieurs maps différentes et j'ai cherché l'id de la map dans les données de paquets. Les Royaumes de l'Est et Kalimdor sont de mauvais candidats car leurs id sont respectivement 0 et 1, inutile de dire que c'est une valeur très répandue dans un paquet. Les id de l'outre terre et de Norfendre sont plus spécifiques et font ressortir moins de paquets. En continuant de chercher, on fini par comprendre quel paquet d'occupe d'envoyer l'id de la map et où se trouve la valeur pour la modifier.
+
 > Liste des id de maps :
 > | ID | Name |
 > | -- | ---- |
