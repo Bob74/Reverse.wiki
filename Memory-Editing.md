@@ -52,7 +52,7 @@ Enfin il faut noter que les bibliothèques permettant de chercher des données e
 
 
 Du coup, j'ai pris des instructions avant et après celles qui m'intéressent pour créer mon pattern :
-> 83 C4 10 89 45 F4 8B 4D F4 8B 45 F8 _**89 48 18**_ EB 0D
+> 83 C4 10 89 45 F4 8B 4D F4 8B 45 F8 _**89 48 18**_ EB 0D  
 > Notez que les fameuses instructions à patcher sont présentes dans le pattern de recherche
 
 Une fois trouvée, les 3 octets responsables des instructions de décréments sont écrasés par 3 octets ne faisant rien.  
