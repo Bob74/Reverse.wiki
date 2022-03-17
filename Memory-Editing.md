@@ -35,7 +35,9 @@ En les remplaçant (patchant) par des instructions qui ne font rien, on empêche
 Quand on arrive ici, on est déjà très content mais ce n'est pas suffisant. Les adresses mémoire changent à chaque lancement de programme et c'est hors de question de se retaper toute cette recherche manuelle à chaque fois.  
 
 ### Comment faire pour retrouver nos valeurs à chaque lancement
-Les gens qui savent utilisent les pointeurs pour accéder à la variable identifiée de façon sûre même après avoir relancé le programme. Le pointeur trouvé amène dynamiquement vers l'emplacement mémoire qui contient notre variable.
+Les gens qui savent utilisent les pointeurs pour accéder à la variable identifiée de façon sûre même après avoir relancé le programme. Le pointeur trouvé amène dynamiquement vers l'emplacement mémoire qui contient notre variable.  
+
+Bon moi, je ne savais pas...
 
 ### Mais quand on est trop nul pour les pointeurs ?
 Ben on y va à la bourrin !  
