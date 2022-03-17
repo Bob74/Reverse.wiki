@@ -56,12 +56,12 @@ Du coup, j'ai pris des instructions avant et après celles qui m'intéressent po
 Une fois trouvée, les 3 octets responsables des instructions de décréments sont écrasés par 3 octets ne faisant rien.  
 En VB (en utilisant la bibliothèque BlackMagic qui ne semble plus être trouvable de nos jours), ça se traduit comme ça :
 ```vb
-    ' Constantes "Infinite Blocks"
-    Public Const infBlockFunc1Pattern As String = "83 C4 10 89 45 F4 8B 4D F4 8B 45 F8 89 48 18 EB 0D"
-    Public Const infBlockFunc1ADD As Integer = 12               '0C (h)         -> Adresse du "mov [eax+18],ecx"
+' Constantes "Infinite Blocks"
+Public Const infBlockFunc1Pattern As String = "83 C4 10 89 45 F4 8B 4D F4 8B 45 F8 89 48 18 EB 0D"
+Public Const infBlockFunc1ADD As Integer = 12               '0C (h)         -> Adresse du "mov [eax+18],ecx"
 
-    Public infBlockFunc1ORG As Byte() = {137, 72, 24}           '89 48 18 (h)   -> mov [eax+18],ecx
-    Public infBlockFunc1MOD As Byte() = {144, 144, 144}         '90 90 90 (h)   -> nop
+Public infBlockFunc1ORG As Byte() = {137, 72, 24}           '89 48 18 (h)   -> mov [eax+18],ecx
+Public infBlockFunc1MOD As Byte() = {144, 144, 144}         '90 90 90 (h)   -> nop
 ```
 
 ```vb
@@ -72,15 +72,15 @@ Dim memStop As IntPtr = "&h7FFFFFFF"
 ' Detection : Infinite blocks
 ' -----------
 Try
-	result = ScanForPattern(memStart.ToInt32, memStop.ToInt32, infBlockFunc1Pattern)
+    result = ScanForPattern(memStart.ToInt32, memStop.ToInt32, infBlockFunc1Pattern)
 Catch ex As Exception
-	' Valeur introuvable (plage d'adresses non allouée / Pb syntaxe pattern ?)
-	MsgBox(ex.ToString, MsgBoxStyle.Critical + MsgBoxStyle.OkOnly, "Critical error")
+    ' Valeur introuvable (plage d'adresses non allouée / Pb syntaxe pattern ?)
+    MsgBox(ex.ToString, MsgBoxStyle.Critical + MsgBoxStyle.OkOnly, "Critical error")
 End Try
 
 If result.Count Then
-	adrInfBlockFunc = result.Item(0)
- 	' adrInfBlockFunc contient l'adresse du début de notre pattern
+    adrInfBlockFunc = result.Item(0)
+    ' adrInfBlockFunc contient l'adresse du début de notre pattern
 End If
 ```
 
