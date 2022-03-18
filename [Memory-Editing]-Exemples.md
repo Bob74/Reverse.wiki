@@ -1,4 +1,4 @@
-# Exemple : Wow Wow serveur officiel (Octobre 2014)
+# Exemple : Wow serveur officiel (Octobre 2014)
 Un chunk de fichier ADT (fichier contenant le terrain) dont chaque point a été mis à la même hauteur.  
 
 Recharger les graphismes du jeu (en passant en low, puis high) et la carte est rechargée, affichant la modification en jeu :  
