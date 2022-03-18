@@ -5,7 +5,7 @@
 1. CLIENT : interception du paquet sur notre ordinateur et modification pour indiquer que l'on possède la licence avant de le renvoyer au processus
 1. CLIENT : le logiciel considère que la licence est active et se lance
 
-# Exemple : Wow (Février 2010 - Event St-Valentin)
+# Exemple : Wow serveur officiel (Février 2010 - Event St-Valentin)
 1. (choix du personnage)
 1. CLIENT : clic sur le bouton de connexion du personnage
 1. SERVEUR : envoie la carte sur laquelle se trouve le personnage, sa position, son stuff, etc
