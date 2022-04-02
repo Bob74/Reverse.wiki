@@ -3,6 +3,7 @@ Pour mettre les choses au clair, la décompilation pure n'existe pas vraiment. U
 
 C'est le même problème qu'essayer de refaire une vache à partir de steaks hachés.
 
+Ce n'est pas pour autant qu'un code compilé est une boite noire. Là où le steak haché contient des fibres de viandes visibles et reconnaissables, un code compilé contient des instructions assembleur tout à fait lisibles.
 
 
 # Désassembler
