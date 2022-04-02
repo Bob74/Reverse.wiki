@@ -15,10 +15,17 @@ _(Exemple d'une partie de programme désassemblé dans **Relyze Desktop**)_
 # Quelques exceptions
 Certains langages permettent la récupération d'un code quasi identique au code source et même du code source complet.
 
-## Langages 
+## Langages à machine virtuelle
+_Java, langages .Net (VB, C#, ...)_  
+Ces langages ne sont pas compilés directement vers l'assembleur mais vers un langage intermédiaire qui est ensuite traduit par la machine virtuelle en instruction assembleur.
+
+Le langage intermédiaire se nomme le **Bytecode** (dénomination Java) ou **Common Intermediate Language** (dénomination Microsoft).
+
+Ce langage intermédiaire comportant beaucoup d'informations (noms de fonctions, variables, etc), il simplifie énormément le travail des désassembleurs qui peuvent ici retrouver un code presque identique au code source.
 
 
+## Langages interprétés (scripts)
+_AutoIt3, Python, ..._  
+Ces langages de scripting ne sont pas compilés mais exécutés par leur interpréteur.
 
-
-
-
+Lorsque l'on créé un fichier exe autonome avec un de ces langages, l'interpréteur est en réalité packagé dans le fichier exe avec le code source et l'exécution du fichier exe va lancer l'interpréteur qui va lire le script embarqué.
