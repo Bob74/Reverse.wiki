@@ -1,7 +1,8 @@
 * [Home](home)
 * General
-  * Désassembler
-    * Outils
+  * [Désassembler](Désassembler)
+    * [Désassembler](Outils)
+    * Exemple
   * [Memory Editing](Memory-Editing)
     * Outils
     * [Exemples](%5BMemory-Editing%5D-Exemples)
