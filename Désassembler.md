@@ -7,10 +7,12 @@ Ce n'est pas pour autant qu'un code compilé est une boite noire. Là où le ste
 
 
 # Désassembler
-Si on ne peut pas ramener le code compilé à son état d'origine, on peut tout de même le visualiser. Et pour ça on fait appel à un désassembleur. Son rôle est de reprendre le fichier compilé et de nous le traduire en une série d'instructions assembleurs (ils font bien plus que ça en réalité).
+Si on ne peut pas ramener le code compilé à son état d'origine, on peut tout de même visualiser ce que la compilation nous a laissé. Et pour ça on fait appel à un désassembleur. Son rôle est de reprendre le fichier compilé et de nous le traduire en une série d'instructions assembleurs (ils font bien plus que ça en réalité mais passons).
 
 ![image](https://user-images.githubusercontent.com/9498543/161389222-4bafe118-302a-4a97-b486-8de2e1289328.png)  
 _(Exemple d'une partie de programme désassemblé dans **Relyze Desktop**)_
+
+Ici, on parle directement au processeur en utilisant les jeux d'instruction qu'il comprend. C'est beaucoup moins lisible qu'un langage de plus haut niveau mais ça peut dépanner.
 
 
 # Quelques exceptions
