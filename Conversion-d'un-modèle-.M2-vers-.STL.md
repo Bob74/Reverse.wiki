@@ -1,6 +1,6 @@
 # Prérequis
 - Commencer par télécharger le jeu dans sa dernière version (créer un compte d'essai gratuit si nécessaire) :
-  - # ## # https://worldofwarcraft.com/fr-fr/start
+  - https://worldofwarcraft.com/fr-fr/start
 - Wow Model Viewer dernière version impérativement :
   - https://wowmodelviewer.net/download/
 - Blender :
