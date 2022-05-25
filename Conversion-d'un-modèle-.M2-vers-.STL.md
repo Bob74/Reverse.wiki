@@ -6,6 +6,9 @@
 - Blender :
   - https://www.blender.org/download/
 
+- WowHead (base de donnée d'objets dans Wow, permet de retrouver des items plus facilement que dans Wow Model Viewer) :
+  - https://fr.wowhead.com/items
+
 # Wow Model Viewer
 ## Utilisation
 - Choisir un personnage
