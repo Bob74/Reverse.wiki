@@ -36,9 +36,37 @@
 ![image](https://user-images.githubusercontent.com/9498543/170594828-79c413c8-c781-4940-96b7-74a8ea04f854.png)
 
 ## Correction du modèle
+- Le modèle peut avoir des problèmes suite à l'export, pour vérifier ça, on passe en mode édition (Edit Mode), on se met en type de sélection "Face", on clic sur une face du modèle et on la déplace :  
+![image](https://user-images.githubusercontent.com/9498543/170597618-cb08aa87-bc60-4769-914c-52691e3220d8.png)
+- Un exemple de modèle corrompu (les faces ne sont pas reliées en elles) : 
+![image](https://user-images.githubusercontent.com/9498543/170598086-2aec0857-179d-4289-9cd7-decc41db7b56.png)
+- Pour corriger ce problème : 
+  - Passer en mode de sélection "Points"
+  - Faire "A" (*Sélectionner tous les points*)
+  - Faire "M" (*Merge vertices*)
+  - Faire "B" (*By distance*)
+- Un message devrait apparaître pour confirmer la fusion des points qui sont superposés :  
+![image](https://user-images.githubusercontent.com/9498543/170599150-dfd44b28-22f0-417a-8309-6fbe51665360.png)
+- On déplace une face pour confirmer qu'elle est bien attachée au reste :  
+![image](https://user-images.githubusercontent.com/9498543/170599900-6edfe7e1-2888-402b-a5ad-b94f324d670a.png)
 
-##
-- Importer le modèle dans Blender
-- Si le modèle a ses faces qui sont détachées, il faut procéder à une opération pour "souder" les points superposés :
+## Lisser le modèle
+- Sélectionner les faces que l'on veut lisser (voir tout sélectionner avec la touche "A")
+- Ici je choisi tout sauf le visage qui est déjà très détaillé
+- Faire clic-droit -> "Subdivide"
+![image](https://user-images.githubusercontent.com/9498543/170601856-2fa33bb1-d5b6-44a7-bfc4-3d8176d25c7a.png)
+- Les options pour la division vont s'afficher en bas à gauche de l'écran :  
+![image](https://user-images.githubusercontent.com/9498543/170602247-f9e311db-2e66-40d3-b571-e9b6b24a3e1f.png)
+- Maintenant que le modèle a plus de faces, on peut les lisser (toujours avec les faces que l'ont lisser sélectionnées) :  
+![image](https://user-images.githubusercontent.com/9498543/170602309-8f03ec06-4200-4b48-94ea-595845fa532d.png)  
+![image](https://user-images.githubusercontent.com/9498543/170602381-ccc5827d-6673-4294-b1db-928bb465ea28.png)
+- "Mais ! Mon modèle est devenu tout dégueulasse en rendu !"  
+![image](https://user-images.githubusercontent.com/9498543/170602475-9e98bbed-ff38-4444-abf8-062cb3abc39c.png)
+- Alors, oui mais c'est fixable facilement. Ce sont les normales des faces qui ne sont plus correctement alignées et donc le calcul des ombres se fait mal
+
+
+## Exporter le modèle au format STL
+![image](https://user-images.githubusercontent.com/9498543/170600367-8afa077b-8307-4dac-9baa-b437dadfef9f.png)
+
 
 
