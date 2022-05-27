@@ -22,12 +22,20 @@
 
 # Blender
 ## Utilisation
+
+![image](https://user-images.githubusercontent.com/9498543/170595521-345dc47a-23d5-4bb8-9f8e-e0002d274771.png)
+
+### Général
 | Commande | Description  |
 | -------- | ------------ |
 | Clic molette | Tourner la caméra |
 | Maj+Clic molette | Bouger la caméra |
 
-![image](https://user-images.githubusercontent.com/9498543/170595521-345dc47a-23d5-4bb8-9f8e-e0002d274771.png)
+### Mode Édition
+| Commande | Description  |
+| -------- | ------------ |
+| Maj+Sélectionner | Ajouter à la sélection |
+| Ctrl+Sélectionner | Soustraire à la sélection |
 
 
 ## Import du modèle
