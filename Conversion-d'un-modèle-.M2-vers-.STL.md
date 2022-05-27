@@ -57,7 +57,7 @@
 ![image](https://user-images.githubusercontent.com/9498543/170601856-2fa33bb1-d5b6-44a7-bfc4-3d8176d25c7a.png)
 - Les options pour la division vont s'afficher en bas à gauche de l'écran :  
 ![image](https://user-images.githubusercontent.com/9498543/170602247-f9e311db-2e66-40d3-b571-e9b6b24a3e1f.png)
-- Maintenant que le modèle a plus de faces, on peut les lisser (toujours avec les faces que l'ont lisser sélectionnées) :  
+- Maintenant que le modèle a plus de faces, on peut les lisser (toujours avec les faces que l'ont veut lisser sélectionnées) :  
 ![image](https://user-images.githubusercontent.com/9498543/170602381-ccc5827d-6673-4294-b1db-928bb465ea28.png)
 - "Mais ! Mon modèle est devenu tout dégueulasse en rendu !"  
 ![image](https://user-images.githubusercontent.com/9498543/170603862-151474df-55e3-4310-ad9d-49fb13e1909d.png)
