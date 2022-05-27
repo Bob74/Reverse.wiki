@@ -58,11 +58,11 @@
 - Les options pour la division vont s'afficher en bas à gauche de l'écran :  
 ![image](https://user-images.githubusercontent.com/9498543/170602247-f9e311db-2e66-40d3-b571-e9b6b24a3e1f.png)
 - Maintenant que le modèle a plus de faces, on peut les lisser (toujours avec les faces que l'ont lisser sélectionnées) :  
-![image](https://user-images.githubusercontent.com/9498543/170602309-8f03ec06-4200-4b48-94ea-595845fa532d.png)  
 ![image](https://user-images.githubusercontent.com/9498543/170602381-ccc5827d-6673-4294-b1db-928bb465ea28.png)
 - "Mais ! Mon modèle est devenu tout dégueulasse en rendu !"  
-![image](https://user-images.githubusercontent.com/9498543/170602475-9e98bbed-ff38-4444-abf8-062cb3abc39c.png)
-- Alors, oui mais c'est fixable facilement. Ce sont les normales des faces qui ne sont plus correctement alignées et donc le calcul des ombres se fait mal
+![image](https://user-images.githubusercontent.com/9498543/170603862-151474df-55e3-4310-ad9d-49fb13e1909d.png)
+
+- Alors déjà ça donne un style, et ensuite oui mais c'est facilement fixable ! Ce sont les normales des faces qui ne sont plus correctement alignées et donc le calcul des ombres se fait mal
   - Sélectionner toutes les faces du modèle
   - Menu "Mesh" -> "Normals" -> "Set from faces"
 ![image](https://user-images.githubusercontent.com/9498543/170603312-070c76ef-648b-4bff-8cd2-50ad28f1331e.png)
