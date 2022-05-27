@@ -60,12 +60,12 @@
 - Maintenant que le modèle a plus de faces, on peut les lisser (toujours avec les faces que l'ont veut lisser sélectionnées) :  
 ![image](https://user-images.githubusercontent.com/9498543/170602381-ccc5827d-6673-4294-b1db-928bb465ea28.png)
 - "Mais ! Mon modèle est devenu tout dégueulasse en rendu !"  
-![image](https://user-images.githubusercontent.com/9498543/170603862-151474df-55e3-4310-ad9d-49fb13e1909d.png)
+![image](https://user-images.githubusercontent.com/9498543/170779132-b5543c74-6ed5-47d6-a508-857ec9a56daa.png)
 - Alors déjà ça donne un style, et ensuite oui mais c'est facilement fixable ! Ce sont les normales des faces qui ne sont plus correctement alignées et donc le calcul des ombres se fait mal
   - Sélectionner toutes les faces du modèle
   - Menu "Mesh" -> "Normals" -> "Recalculate Outside"
   - Puis menu "Mesh" -> "Normals" -> "Set from faces"
-![image](https://user-images.githubusercontent.com/9498543/170603312-070c76ef-648b-4bff-8cd2-50ad28f1331e.png)
+![image](https://user-images.githubusercontent.com/9498543/170779954-bde3ff05-9698-4b16-a54f-d3f81caefc56.png)
 - A noter que ceci ne gêne en rien pour l'impression, c'est seulement gênant dans les moteurs de rendu 3D qui ont besoin des normales pour calculer des effets
 
 - Résultat du lissage :  
