@@ -61,12 +61,15 @@
 ![image](https://user-images.githubusercontent.com/9498543/170602381-ccc5827d-6673-4294-b1db-928bb465ea28.png)
 - "Mais ! Mon modèle est devenu tout dégueulasse en rendu !"  
 ![image](https://user-images.githubusercontent.com/9498543/170603862-151474df-55e3-4310-ad9d-49fb13e1909d.png)
-
 - Alors déjà ça donne un style, et ensuite oui mais c'est facilement fixable ! Ce sont les normales des faces qui ne sont plus correctement alignées et donc le calcul des ombres se fait mal
   - Sélectionner toutes les faces du modèle
   - Menu "Mesh" -> "Normals" -> "Set from faces"
 ![image](https://user-images.githubusercontent.com/9498543/170603312-070c76ef-648b-4bff-8cd2-50ad28f1331e.png)
 - A noter que ceci ne gêne en rien pour l'impression, c'est seulement gênant dans les moteurs de rendu 3D qui ont besoin des normales pour calculer des effets
+
+- Résultat du lissage :  
+![image](https://user-images.githubusercontent.com/9498543/170604627-b0ea1ebd-59da-4beb-8af3-159fdbe7f105.png)
+![image](https://user-images.githubusercontent.com/9498543/170604608-c814097f-43dd-440c-9600-5fa6a89beb12.png)
 
 
 ## Exporter le modèle au format STL
