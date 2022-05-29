@@ -5,7 +5,7 @@
   - https://wowmodelviewer.net/download/
 - Blender :
   - https://www.blender.org/download/
-- 3D Blender :
+- 3D Builder :
   - https://apps.microsoft.com/store/detail/3d-builder/9WZDNCRFJ3T6?hl=fr-fr&gl=FR
 - WowHead (base de donnée d'objets dans Wow, permet de retrouver des items plus facilement que dans Wow Model Viewer) :
   - https://fr.wowhead.com/items
