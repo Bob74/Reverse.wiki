@@ -5,7 +5,8 @@
   - https://wowmodelviewer.net/download/
 - Blender :
   - https://www.blender.org/download/
-
+- 3D Blender :
+  - https://apps.microsoft.com/store/detail/3d-builder/9WZDNCRFJ3T6?hl=fr-fr&gl=FR
 - WowHead (base de donnée d'objets dans Wow, permet de retrouver des items plus facilement que dans Wow Model Viewer) :
   - https://fr.wowhead.com/items
 
@@ -82,7 +83,17 @@
 
 
 ## Exporter le modèle au format STL
+
+Il faut maintenant exporter le modèle depuis Blender et l'importer dans 3D Builder pour qu'il soit préparé à l'impression et mis aux dimensions voulues
+
+### Blender
 ![image](https://user-images.githubusercontent.com/9498543/170600367-8afa077b-8307-4dac-9baa-b437dadfef9f.png)
+
+### 3D Builder
+- Importer le modèle STL dans 3D Builder
+- Cliquer sur le warning de correction du modèle qui apparaît en bas à droite :
+![image](https://user-images.githubusercontent.com/9498543/170893715-d6400606-86d4-402b-b1e0-a99348cfe6da.png)
+Le peu modèle peut être déformé après la correction effectuée, vérifier s'il est toujours correct.
 
 
 
