@@ -91,9 +91,15 @@ Il faut maintenant exporter le modèle depuis Blender et l'importer dans 3D Buil
 
 ### 3D Builder
 - Importer le modèle STL dans 3D Builder
-- Cliquer sur le warning de correction du modèle qui apparaît en bas à droite :
-![image](https://user-images.githubusercontent.com/9498543/170893715-d6400606-86d4-402b-b1e0-a99348cfe6da.png)
-Le peu modèle peut être déformé après la correction effectuée, vérifier s'il est toujours correct.
+- Cliquer sur le warning de correction du modèle qui apparaît en bas à droite :  
+![image](https://user-images.githubusercontent.com/9498543/170893857-bdde1e03-1247-4af1-bcc5-a5a7a5c69b34.png)
+
+Le modèle peut être déformé après la correction effectuée, vérifier s'il est toujours correct.
+
+- Cliquer sur le modèle pour le redimensionner :  
+![image](https://user-images.githubusercontent.com/9498543/170893829-beddaaa2-80cb-4ee0-943c-53e4c6eda80b.png)
+- Une autre option intéressante du logiciel est de rendre le modèle creux :  
+![image](https://user-images.githubusercontent.com/9498543/170893912-bae6ecdb-1d41-4e9b-9ed7-582f00d08667.png)
 
 
 
