@@ -1,3 +1,5 @@
+Conversion d'un modèle 3D issu du jeu World of Warcraft vers un format imprimable en 3D.
+
 # Prérequis
 - Commencer par télécharger le jeu dans sa dernière version (créer un compte d'essai gratuit si nécessaire) :
   - https://worldofwarcraft.com/fr-fr/start
