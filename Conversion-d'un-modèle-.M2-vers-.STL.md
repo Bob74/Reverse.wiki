@@ -77,7 +77,7 @@ Conversion d'un modèle 3D issu du jeu World of Warcraft vers un format imprimab
   - Menu "Mesh" -> "Normals" -> "Recalculate Outside"
   - Puis menu "Mesh" -> "Normals" -> "Set from faces"
 ![image](https://user-images.githubusercontent.com/9498543/170779954-bde3ff05-9698-4b16-a54f-d3f81caefc56.png)
-- A noter que ceci ne gêne en rien pour l'impression, c'est seulement gênant dans les moteurs de rendu 3D qui ont besoin des normales pour calculer des effets
+- ~A noter que ceci ne gêne en rien pour l'impression, c'est seulement gênant dans les moteurs de rendu 3D qui ont besoin des normales pour calculer des effets~ EDIT : ⚠️ C'est bien un paramètre dont les slicer tiennent compte pour l'impression ! Il est important de corriger le sens des normales avant l'export.
 
 - Résultat du lissage :  
 ![image](https://user-images.githubusercontent.com/9498543/170604627-b0ea1ebd-59da-4beb-8af3-159fdbe7f105.png)
