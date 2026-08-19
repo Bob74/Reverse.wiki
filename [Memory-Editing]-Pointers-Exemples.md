@@ -47,4 +47,14 @@ Note : si vous pouvez modifier le FOV mais qu'il revient à la normale dès que 
 
 ## Pouvoir retrouver la valeur après avoir quitté le jeu
 
-Pour ça on va utiliser les pointeurs (mais ceux là sont sympas).
+Pour ça on va utiliser [les pointeurs](https://github.com/Bob74/Reverse/wiki/[Memory-Editing]-Pointers) (mais ceux là sont sympas). On va commencer par demander à Cheat Engine de générer une map des pointeurs que l'on pourra utiliser ensuite.
+
+<img width="573" height="597" alt="image" src="https://github.com/user-attachments/assets/143aeadc-2619-4d01-92ad-ec936161c078" />
+
+⚠️ **Attention : ** la génération cette map va **temporairement** prendre plusieurs giga-octets (~5Go) sur votre disque, assurez-vous d'avoir de la place pendant la génération. Après ça, la carte en elle même ne pèsera qu'une centaine de Mo
+
+Donnez le nom que vous voulez au fichier, assurez-vous juste d'être capable de le retrouver pour l'étape suivante.
+
+Patientez quelques minutes le temps que la génération se termine.
+
+
