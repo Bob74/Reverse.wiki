@@ -19,7 +19,7 @@ Maintenant on va commencer la partie rébarbative. On va dans les options et on 
 
 <img alt="Slider de FOV en jeu" src="https://github.com/user-attachments/assets/331cd3ba-b782-4fd2-a402-4f8011ac046a" />
 
-⚠️ **Attention : ** le FOV ne s'applique réellement qu'après être revenu en jeu, il faudra donc :
+⚠️ **Attention :** le FOV ne s'applique réellement qu'après être revenu en jeu, il faudra donc :
 - Appliquer la modification
 - Revenir jusqu'en jeu (on voit le FOV changer à ce moment)
 - Faire notre recherche dans Cheat Engine de type `Increased value` ou `Decreased value` (suivant si on a augmenté ou réduit le FOV)
@@ -53,7 +53,7 @@ Pour ça on va utiliser [les pointeurs](https://github.com/Bob74/Reverse/wiki/[M
 
 <img alt="Génération de la pointermap" src="https://github.com/user-attachments/assets/143aeadc-2619-4d01-92ad-ec936161c078" />
 
-⚠️ **Attention : ** la génération cette map va **temporairement** prendre plusieurs giga-octets (~5Go) sur votre disque, assurez-vous d'avoir de la place pendant la génération. Après ça, la carte en elle même ne pèsera qu'une centaine de Mo
+⚠️ **Attention :** la génération cette map va **temporairement** prendre plusieurs giga-octets (~5Go) sur votre disque, assurez-vous d'avoir de la place pendant la génération. Après ça, la carte en elle même ne pèsera qu'une centaine de Mo
 
 Donnez le nom que vous voulez au fichier, assurez-vous juste d'être capable de le retrouver pour l'étape suivante.
 
