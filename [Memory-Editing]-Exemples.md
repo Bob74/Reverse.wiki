@@ -4,6 +4,8 @@ Un chunk de fichier ADT (fichier contenant le terrain) dont chaque point a été
 Recharger les graphismes du jeu (en passant en low, puis high) et la carte est rechargée, affichant la modification en jeu :  
 ![WoWScrnShot_061014_223848](https://user-images.githubusercontent.com/9498543/158701253-610849a9-6441-488a-b4f0-0b586a3c9ec2.jpg)
 
+Pour ça j'ai ouvert le fichier ADT extrait du jeu et retrouvé les coordonnées des points constituant les sommets du maillage du terrain. J'ai ensuite recherché ces points en mémoire et les ait tous écrasés avec la même valeur. De mémoire j'avais préparé une version modifiée du fichier ADT avec tous les points remplacés que j'ai ensuite copié/collé en mémoire pour écraser la totalité du fichier en une fois.
+
 # Exemple : StarforgeTools
 > On notera que Starforge est un jeu **Unity** (donc .Net) et qu'il aurait été beauuuuucoup plus facile de le modder en éditant son code directement avec un [outil adapté](%5BDot-Net-Framework%5D-Outils), mais je ne le savais pas encore...
 
