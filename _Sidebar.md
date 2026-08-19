@@ -8,6 +8,8 @@
     * [Exemples](%5BMemory-Editing%5D-Exemples)
     * [Les pointeurs](%5BMemory-Editing%5D-Pointers)
     * [Les pointeurs - Exemples](%5BMemory-Editing%5D-Pointers-Exemples)
+    * [Patching](%5BMemory-Editing%5D-Patching)
+    * [Patching - Exemples](%5BMemory-Editing%5D-Patching-Exemples)
   * [Packet Editing](Packet-Editing)
     * Outils
     * [Exemples](%5BPacket-Editing%5D-Exemples)
