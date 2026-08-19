@@ -1,4 +1,4 @@
-# Exemples commun
+# Exemple commun pour un crack de logiciel
 1. (lancement d'un logiciel à licence)
 1. CLIENT : envoie une demande au serveur pour savoir si le logiciel est activé
 1. SERVEUR : renvoie que nous n'avons pas de licence
