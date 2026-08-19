@@ -7,7 +7,7 @@ Recharger les graphismes du jeu (en passant en low, puis high) et la carte est r
 Pour ça j'ai ouvert le fichier ADT extrait du jeu et retrouvé les coordonnées des points constituant les sommets du maillage du terrain. J'ai ensuite recherché ces points en mémoire et les ait tous écrasés avec la même valeur. De mémoire j'avais préparé une version modifiée du fichier ADT avec tous les points remplacés que j'ai ensuite copié/collé en mémoire pour écraser la totalité du fichier en une fois.
 
 # Exemple : StarforgeTools
-> On notera que Starforge est un jeu **Unity** (donc .Net) et qu'il aurait été beauuuuucoup plus facile de le modder en éditant son code directement avec un [outil adapté](%5BDot-Net-Framework%5D-Outils), mais je ne le savais pas encore...
+> On notera que Starforge est un jeu **Unity** (donc .Net) et qu'il aurait été beauuuuucoup plus facile de le modder en éditant son code directement avec un [outil adapté](https://github.com/Bob74/Reverse/wiki/.Net-Framework), mais je ne le savais pas encore...
 
 ### Contexte concernant le jeu
 Starforge était un jeu non terminé fait par des arnaqueurs, certes. Mais il était un bon terrain de jeu pour pratiquer le Memory Editing par recherche de patterns.  
@@ -20,7 +20,7 @@ Les fonctionnalités à implémenter étaient :
   * Blocks infinis (ne pas dépenser nos blocks lorsqu'on les poses)
 
 ### Bon, comment on procède ?
-Avec mes connaissances du moment, le reflexe a été de sortir [Cheat Engine](https://github.com/cheat-engine/cheat-engine) et de rechercher l'adresse mémoire dont la valeur contenait le nombre de blocks que je pouvais poser.  
+Avec mes connaissances du moment, le réflexe a été de sortir [Cheat Engine](https://github.com/cheat-engine/cheat-engine) et de rechercher l'adresse mémoire dont la valeur contenait le nombre de blocks que je pouvais poser.  
 
 Après avoir trouvé la valeur, je pouvais la figer (fonction très pratique de Cheat Engine qui vient réécrire la valeur en permanence à l'adresse mémoire) et l'augmenter. En regardant depuis quels instructions l'adresse mémoire était écrite, j'ai pu retrouver le code qui faisait le décrément de la valeur depuis Cheat Engine.  
 
