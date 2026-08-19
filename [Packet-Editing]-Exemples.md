@@ -16,6 +16,8 @@ Pour ça on recherche l'id de la map sur laquelle on devrait apparaître et on l
 1. SERVEUR : envoie la carte sur laquelle se trouve le personnage, sa position, son stuff, etc
 1. CLIENT : charge la carte correspondante, place le joueur, l'équipe, etc
 
+Il faut intervenir entre les étapes 3 et 4 pour altérer ce que le serveur nous envoie et faire croire au client que notre joueur est sur une carte totalement différente.
+
 ## Démarche
 Le plus dur est de trouver l'emplacement de l'id de map dans les données du paquet. Pour le retrouver, je me suis connecté plusieurs fois avec mes personnages depuis plusieurs maps différentes et j'ai cherché l'id de la map dans les données de paquets. Les Royaumes de l'Est et Kalimdor sont de mauvais candidats car leurs id sont respectivement 0 et 1, inutile de dire que c'est une valeur très répandue dans un paquet. Les id de l'outre terre et de Norfendre sont plus spécifiques et font ressortir moins de paquets. En continuant de chercher, on fini par comprendre quel paquet s'occupe d'envoyer l'id de la map et où se trouve la valeur pour la modifier.  
 
