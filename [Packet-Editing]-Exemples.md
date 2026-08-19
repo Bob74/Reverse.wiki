@@ -1,4 +1,5 @@
 # Exemple commun pour un crack de logiciel
+## Workflow d'un crack
 1. (lancement d'un logiciel à licence)
 1. CLIENT : envoie une demande au serveur pour savoir si le logiciel est activé
 1. SERVEUR : renvoie que nous n'avons pas de licence
@@ -6,17 +7,19 @@
 1. CLIENT : le logiciel considère que la licence est active et se lance
 
 # Exemple : Wow serveur officiel (Février 2010 - Event St-Valentin)
+> But : modifier l'id de map envoyé par le serveur vers notre client pour en charger une autre à la place.  
+Pour ça on recherche l'id de la map sur laquelle on devrait apparaître et on le remplace par un autre.  
+
+## Workflow de base
 1. (choix du personnage)
 1. CLIENT : clic sur le bouton de connexion du personnage
 1. SERVEUR : envoie la carte sur laquelle se trouve le personnage, sa position, son stuff, etc
 1. CLIENT : charge la carte correspondante, place le joueur, l'équipe, etc
 
-But : modifier l'id de map envoyé par le serveur vers notre client pour en charger une autre à la place.  
-Pour ça on recherche l'id de la map sur laquelle on devrait apparaître et on le remplace par un autre.  
+## Démarche
+Le plus dur est de trouver l'emplacement de l'id de map dans les données du paquet. Pour le retrouver, je me suis connecté plusieurs fois avec mes personnages depuis plusieurs maps différentes et j'ai cherché l'id de la map dans les données de paquets. Les Royaumes de l'Est et Kalimdor sont de mauvais candidats car leurs id sont respectivement 0 et 1, inutile de dire que c'est une valeur très répandue dans un paquet. Les id de l'outre terre et de Norfendre sont plus spécifiques et font ressortir moins de paquets. En continuant de chercher, on fini par comprendre quel paquet s'occupe d'envoyer l'id de la map et où se trouve la valeur pour la modifier.  
 
-Le plus dur est de trouver l'emplacement de l'id de map dans les données du paquet. Pour le retrouver, je me suis connecté plusieurs fois avec mes personnages depuis plusieurs maps différentes et j'ai cherché l'id de la map dans les données de paquets. Les Royaumes de l'Est et Kalimdor sont de mauvais candidats car leurs id sont respectivement 0 et 1, inutile de dire que c'est une valeur très répandue dans un paquet. Les id de l'outre terre et de Norfendre sont plus spécifiques et font ressortir moins de paquets. En continuant de chercher, on fini par comprendre quel paquet d'occupe d'envoyer l'id de la map et où se trouve la valeur pour la modifier.  
-
-Et additionnellement, par chance les données n'étaient pas chiffrée ! Si les données étaient chiffrées et devaient être déchiffrées par le client, je n'aurais rien pu faire car modifier 1 octet du paquet aurait fausser toute la chaîne, le rendant illisible par le jeu.
+Additionnellement, par chance, les données n'étaient pas chiffrée ! Si les données étaient chiffrées et devaient être déchiffrées par le client, je n'aurais rien pu faire car modifier 1 octet du paquet aurait fausser toute la chaîne, le rendant illisible par le jeu.
 
 > Liste des id de maps :
 > | ID | Name |
