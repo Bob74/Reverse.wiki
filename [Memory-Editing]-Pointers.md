@@ -58,9 +58,9 @@ Voici une représentation du stockage de la structure en mémoire :
 Petite note. Dans ce cas précis, notre adresse de structure est également notre adresse de FOV car il s'agit de la première variable. Ce sera rarement le cas en pratique (ce serait un vrai coup de bol que la variable qui nous intéresse soit la première variable de sa structure). Donc très souvent, on accédera à notre variable avec un décalage (`offset`). Cas concret si on veut lire la valeur de `x` qui est la seconde variable de la structure, il faudra lire de `0x12345678 + 0x4` à `0x12345678 + 0x7`.
 
 Et ça se retrouve dans les pointeurs de Cheat Engine ! On va chercher une valeur et quand on va chercher ses pointeurs, on trouvera par exemple :
-- 0x12345678 + 0xC + 0x4
+- `0x12345678` + `0xC` + `0x4`
 
-Ça voudra dire que la valeur que l'on cherche se trouve potentiellement derrière un code de ce genre :
+Ça voudra dire que la valeur que l'on cherche se trouve derrière un code qui doit ressembler à ça :
 ```cpp
 // main.cpp
 Player* player; // contient 0x12345678
@@ -83,3 +83,10 @@ struct Camera {
 };
 ```
 
+# Pourquoi ça permet de retrouver sa variable même après avoir fermé le programme
+
+Pour plusieurs raisons, toutes les données du jeu vont complètement changer d'adresses mémoire à chaque lancement. **Toutes** ? Non ! Les variables globales et statiques reprennent la même adresse à chaque chargement. Et ces variables vont devenir notre point d'entrée vers les valeurs qui nous intéressent réellement.
+
+Par exemple, si on reprend le cas du joueur et de sa caméra, il y a fort à parier que le joueur soit une variable globale car il va être utilisé partout tout le long du jeu (ou alors il fera partie d'un autre système qui, lui, sera global ou statique).
+
+Retrouver l'adresse mémoire de la structure `Player`, c'est s'assurer de retrouver le FOV en suivant le chemin des pointeurs.
