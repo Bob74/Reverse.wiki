@@ -102,3 +102,41 @@ Maintenant qu'on a notre liste d'adresse avec pointeurs, on serre les doigts, on
 On voit que dans la bataille, deux adresses ont survécus, et on est heureux ☺️
 
 Les deux adresses utilisent des chemins différents pour cibler la même variable, on peut garder l'une ou l'autre sans distinction (ou les deux si vous êtes parano comme moi).
+
+# COOL ! Mais moi le FOV se reset dès que je quitte le menu !!
+
+Alors, oui, bon...
+
+Ça veut dire que quelque chose vient écrire la valeur que le FOV est sensé avoir pendant que le jeu tourne (certainement à chaque frame, ça doit faire partie de la pipeline de rendu de la scène).
+
+On peut ruser en empêcher le jeu de réécrire la variable.
+
+Pour ça on va chercher qui écrit dans la variable :
+
+<img alt="Trouver qui écrit à cette adresse" src="https://github.com/user-attachments/assets/b9810898-be78-4a4e-b6eb-1c6afe0bbd51" />
+
+On accepte d'attacher le debugger de Cheat Engine au processus.
+
+Si vous avez déjà trouvé votre pointer, une fenêtre supplémentaire va s'afficher :
+
+<img alt="Qui écrit au contenu du pointeur" src="https://github.com/user-attachments/assets/7c5f11ef-0569-4412-a250-17092fddf11b" />
+
+On indique que l'on veut savoir qui écrit dans la valeur à l'adresse indiquée par le pointeur (et non pas qui écrit le pointeur en lui même).
+
+Pas besoin de faire tourner le scan très longtemps, on le tient le saligaud :
+
+<img alt="Ecriture du FOV en jeu" src="https://github.com/user-attachments/assets/b65388fd-b85f-43e9-8fef-72564ae01783" />
+
+On affiche la vue [désassembleur](https://github.com/Bob74/Reverse/wiki/Memory-Editing#m%C3%A9moire-et-code-assembleur).
+
+> ℹ️ La vue désassembleur : elle nous montre le code du jeu (code assembleur interprété par le processeur). Ici on peut suivre le déroulé du code (mais bon courage) et surtout modifier les instructions assembleur pour changer le comportement du programme
+
+<img alt="Désassembleur" src="https://github.com/user-attachments/assets/76399cad-283a-407a-b941-95cddd424cbe" />
+
+La fenêtre qui s'affiche nous montre le code assembleur et a déjà pré-sélectionné notre coupable. On va le rendre inoffensif en remplaçant son code par du code qui ne fait rien (il y a une instruction assembleur pour ça : `nop` (code hexa 0x90)) :
+
+<img alt="NOP NOP NOP NOP" src="https://github.com/user-attachments/assets/23bf014b-33e2-4d88-9281-43665a4a4db0" />
+
+Et voilà ! A partir de maintenant nous sommes les seules à écrire dans cette variable.
+
+<img alt="FOV 160" src="https://github.com/user-attachments/assets/1812d998-6fb5-4ad8-bb61-807446fe959e" />
