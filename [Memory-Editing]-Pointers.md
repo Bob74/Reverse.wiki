@@ -28,12 +28,12 @@ Camera* playerCamera; // Contient en fait une adresse mémoire. En code ça se g
 
 Quand on voudra accéder au FOV (donc `playerCamera->fov`), on fera en fait la gymnastique suivante :
 - Lire la valeur de la variable `playerCamera` ==> renvoie l'adresse mémoire de la structure : `0x12345678`
-- Lire de `0x12345678 + 0x0` à `0x12345678 + 0x4` ==> **Pourquoi de 0x0 à 0x4 ?** Car notre variable `fov` est un float et un float mesure 4 octets, il nous faut donc lire les 4 premiers octets de la structure
+- Lire de `0x12345678 + 0x0` à `0x12345678 + 0x3` ==> **Pourquoi de 0x0 à 0x3 ?** Car notre variable `fov` est un float et un float mesure 4 octets, il nous faut donc lire les 4 premiers octets de la structure
 - Transformer cette valeur binaire en `float` et nous la retourner
 
 Voici une représentation du stockage de la structure en mémoire :
 ```
-// Camera
+// Structure Camera située à 0x12345678
 0x12345678 = float fov
 0x12345679 = float fov
 0x1234567A = float fov
@@ -54,3 +54,32 @@ Voici une représentation du stockage de la structure en mémoire :
 0x12345686 = float z
 0x12345687 = float z
 ```
+
+Petite note. Dans ce cas précis, notre adresse de structure est également notre adresse de FOV car il s'agit de la première variable. Ce sera rarement le cas en pratique (ce serait un vrai coup de bol que la variable qui nous intéresse soit la première variable de sa structure). Donc très souvent, on accédera à notre variable avec un décalage (`offset`). Cas concret si on veut lire la valeur de `x` qui est la seconde variable de la structure, il faudra lire de `0x12345678 + 0x4` à `0x12345678 + 0x7`.
+
+Et ça se retrouve dans les pointeurs de Cheat Engine ! On va chercher une valeur et quand on va chercher ses pointeurs, on trouvera par exemple :
+- 0x12345678 + 0xC + 0x4
+
+Ça voudra dire que la valeur que l'on cherche se trouve potentiellement derrière un code de ce genre :
+```cpp
+// main.cpp
+Player* player; // contient 0x12345678
+
+// player.cpp
+struct Player {
+    int health; // 0x0
+    int armor;  // 0x4
+    float speed; // 0x8
+    Camera* camera; // 0xC
+}
+
+// camera.cpp
+struct Camera {
+    int camera_type; // 0x0
+    float fov; // 0x4
+    float x; // 0x8
+    float y; // 0xC
+    float z; // 0x10
+};
+```
+
