@@ -7,6 +7,7 @@
     * [Outils](%5BMemory-Editing%5D-Outils)
     * [Exemples](%5BMemory-Editing%5D-Exemples)
     * [Les pointeurs](%5BMemory-Editing%5D-Pointers)
+    * [Les pointeurs - Exemples](%5BMemory-Editing%5D-Pointers-Exemples)
   * [Packet Editing](Packet-Editing)
     * Outils
     * [Exemples](%5BPacket-Editing%5D-Exemples)
